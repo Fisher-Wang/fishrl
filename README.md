@@ -1,3 +1,5 @@
+
+
 # 🐟 FishRL
 
 FishRL is a collection of popular deep reinforcement learning algorithms implemented in PyTorch, designed for robotics and embodied AI research. It supports both state-based and visual (RGB) observations, and provides clean, reference implementations of methods ranging from PPO and SAC to more advanced approaches such as Dreamer v3.
@@ -66,6 +68,7 @@ uv pip install isaacgym/python
 git clone --depth 1 https://github.com/isaac-sim/IsaacGymEnvs && cd IsaacGymEnvs
 uv pip install -e .
 cd ../..
+uv pip install -e .
 uv pip install networkx==2.1
 ```
 </details>
